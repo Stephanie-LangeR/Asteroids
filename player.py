@@ -3,8 +3,6 @@ from circleshape import *
 from constants import *
 from shot import *
 
-
-
 class Player(CircleShape):
     timer = 0
     def __init__(self, x, y):
